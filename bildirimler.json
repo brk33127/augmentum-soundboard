@@ -1,0 +1,20 @@
+{
+  "notes": [
+    {
+      "id": "n-test-1",
+      "date": "2026-12-06T13:37:20.420Z",
+      "from": "Augmentum",
+      "title": "Deneme duyurusu",
+      "body": "Bu bir deneme bildirimidir.\nİkinci satır.",
+      "sig": "7fBVFyL0gL1QRJknqzl8UTu8LTVV1yDDhS8SErQJu1KiYL2Zh7PHDhDGcC8qAfWF0XDV4f1JWxnFSOS4+9p+AA=="
+    },
+    {
+      "id": "n-fake",
+      "date": "2026-12-06T13:37:20.440Z",
+      "from": "Augmentum",
+      "title": "SAHTE",
+      "body": "imzasız",
+      "sig": "AAAA"
+    }
+  ]
+}
