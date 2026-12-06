@@ -7,22 +7,6 @@
       "title": "Yeni sürüm: 1.6.0",
       "body": "Bu sürümde gelenler:\n- Bildirimler: Üst çubuktaki Bildirimler düğmesinden geliştirici duyurularını ve yeni sürümleri görebilirsin. Yeni bir şey gelince Windows bildirimi de çıkar.\n- Üst çubuk dar pencerede daha düzenli: bağlantı durumu artık kesilmeden görünüyor.",
       "sig": "pYDHm9fU3E6GFnjSj75dfkTKbt/afcnSs2NRKQKV2AROoniL17HF4m3eHoKaEB+eZD7mDqAMKOXY4CpTqYHHAA=="
-    },
-    {
-      "id": "n-test-1",
-      "date": "2026-12-06T13:37:20.420Z",
-      "from": "Augmentum",
-      "title": "Deneme duyurusu",
-      "body": "Bu bir deneme bildirimidir.\nİkinci satır.",
-      "sig": "7fBVFyL0gL1QRJknqzl8UTu8LTVV1yDDhS8SErQJu1KiYL2Zh7PHDhDGcC8qAfWF0XDV4f1JWxnFSOS4+9p+AA=="
-    },
-    {
-      "id": "n-fake",
-      "date": "2026-12-06T13:37:20.440Z",
-      "from": "Augmentum",
-      "title": "SAHTE",
-      "body": "imzasız",
-      "sig": "AAAA"
     }
   ]
 }
